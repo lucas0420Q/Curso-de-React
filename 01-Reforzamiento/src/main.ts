@@ -11,7 +11,8 @@ import './style.css'
 // import { Owner } from './Bases/data/heroes.data';
 // import { getHeroesByOwner } from './Bases/Segunda_tarea';
 // import './Bases/09-promises'
-import './Bases/10-fetch-api'
+// import './Bases/10-fetch-api'
+import './Bases/11-async-await'
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <div>
