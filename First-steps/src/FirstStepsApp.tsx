@@ -1,14 +1,31 @@
+import { ItemCounter } from "./shopping-cart/ItemCounter";
+
+interface ItemInCart {
+    productName: string;
+    quantity: number;
+}
+
+const itemsInCart: ItemInCart[] = [
+    { productName: 'Nitendo Switch 2', quantity: 1 },
+    { productName: 'PlayStation 5', quantity: 2 },
+    { productName: 'Xbox Series X', quantity: 5 },
+]
+
 export function FirstStepsApp() {
     return (
         <>
-        <h1>My First React App !!</h1>
-        <p>Esto es un parrafo!!</p>
+            <h1>Carrito de Compras</h1>
 
-        <button>Click me</button>
+            {
+                itemsInCart.map(({ productName, quantity }) => (
+                    <ItemCounter key={productName} name={productName} quantity={quantity} />
+                ))
+            }
 
-        <div>
-        <h2>Hola dentro de un div</h2>
-        </div>
+            {/* <ItemCounter name="Nitendo Switch 2" quantity={1} />
+            <ItemCounter name="PlayStation 5" quantity={2} />
+            <ItemCounter name="Xbox Series X" quantity={3} /> */}
+
         </>
     );
 }
